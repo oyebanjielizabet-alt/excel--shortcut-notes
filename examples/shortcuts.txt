@@ -1,0 +1,9 @@
+
+Ctrl + c                          copy
+Ctrl + v                            Paste
+Ctrl + z                            undo
+Ctrl + D                            fill down
+Ctrl + Shift +L                      toggle filters
+ctrl + Arrow                         jump to data edge
+Ctrl + Home                          go  to A1
+Alt  +                               Autosum
